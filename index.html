@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuri Mijail Hans Silva Ramos | Web Personal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --color-1: #BA13B7;
+            --color-2: #BA6913;
+            --color-3: #1377B7;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(186,19,183,0.95) 0%, rgba(186,105,19,0.95) 100%);
+        }
+        
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #BA13B7;
+            transform: translateY(-2px);
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(to right, #BA13B7, #BA6913);
+            bottom: -8px;
+            left: 0;
+        }
+        
+        .achievement-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .achievement-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .photo-frame {
+            border: 6px solid white;
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#BA13B7] to-[#BA6913] flex items-center justify-center text-white font-bold text-xl">YS</div>
+                    <div>
+                        <h1 class="text-2xl font-bold text-gray-800">Yuri Silva</h1>
+                        <p class="text-xs text-gray-500 -mt-1">Ingeniero de Sistemas</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="#sobre-mi" class="nav-link text-gray-700">Sobre Mí</a>
+                    <a href="#experiencia" class="nav-link text-gray-700">Experiencia</a>
+                    <a href="#proyectos" class="nav-link text-gray-700">Proyectos</a>
+                    <a href="#educacion" class="nav-link text-gray-700">Educación</a>
+                    <a href="#contacto" class="nav-link text-gray-700">Contacto</a>
+                </div>
+                <a href="#" onclick="downloadCV()" 
+                   class="bg-gradient-to-r from-[#BA13B7] to-[#BA6913] text-white px-6 py-2.5 rounded-full font-medium hover:shadow-lg transition-all flex items-center gap-2">
+                    <i class="fas fa-download"></i>
+                    Descargar CV
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg text-white min-h-screen flex items-center">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-5xl md:text-6xl font-bold leading-tight">Yuri Mijail Hans<br>Silva Ramos</h2>
+                    <p class="text-2xl mt-4 text-white/90">Ingeniero de Sistemas • 12 años de experiencia</p>
+                    <p class="mt-6 text-lg max-w-lg text-white/80">
+                        Especialista en desarrollo web, análisis de datos y administración de sistemas. 
+                        Apasionado por la transformación digital y las tecnologías educativas.
+                    </p>
+                </div>
+                
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contacto" 
+                       class="bg-white text-[#BA13B7] px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-all flex items-center gap-2">
+                        <i class="fas fa-envelope"></i>
+                        Contactarme
+                    </a>
+                    <a href="#proyectos" 
+                       class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
+                        Ver Proyectos
+                    </a>
+                </div>
+
+                <div class="flex gap-8 text-sm">
+                    <div>
+                        <div class="text-4xl font-bold">12+</div>
+                        <div class="text-white/70">Años de experiencia</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold">50+</div>
+                        <div class="text-white/70">Proyectos completados</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold">15+</div>
+                        <div class="text-white/70">Clientes satisfechos</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center">
+                <img src="perfil-yuri.png" alt="Yuri Mijail Hans Silva Ramos" 
+                     class="photo-frame w-80 h-80 object-cover rounded-3xl">
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-4xl"></i>
+        </div>
+    </header>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-gray-800 mb-12">Sobre Mí</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="prose text-gray-600 leading-relaxed text-lg">
+                    <p>Ingeniero de Sistemas titulado con Maestría en Tecnologías Educativas. Con más de 12 años de experiencia liderando proyectos tecnológicos, administración de plataformas virtuales y desarrollo de soluciones personalizadas.</p>
+                    <p>Mi enfoque combina habilidades técnicas sólidas con un fuerte sentido de liderazgo y trabajo en equipo. He contribuido significativamente a la digitalización de procesos en instituciones educativas y empresas privadas.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <div class="text-[#BA13B7] text-4xl mb-2">💻</div>
+                        <div class="font-semibold">Desarrollo Full Stack</div>
+                        <div class="text-sm text-gray-500">PHP, Python, Yii, VBA</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <div class="text-[#BA6913] text-4xl mb-2">📊</div>
+                        <div class="font-semibold">Análisis de Datos</div>
+                        <div class="text-sm text-gray-500">PostgreSQL, MySQL, Reportes</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <div class="text-[#1377B7] text-4xl mb-2">☁️</div>
+                        <div class="font-semibold">Infraestructura</div>
+                        <div class="text-sm text-gray-500">Redes, Servidores, Seguridad</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <div class="text-emerald-600 text-4xl mb-2">🎓</div>
+                        <div class="font-semibold">Educación Digital</div>
+                        <div class="text-sm text-gray-500">Moodle, Plataformas Virtuales</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logros Destacados -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold mb-12 text-center text-white">Logros Destacados</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="achievement-card bg-gray-800 p-8 rounded-3xl text-center">
+                    <div class="text-6xl font-bold text-[#BA13B7] mb-2">200+</div>
+                    <div class="text-xl font-semibold mb-2">Certificados Entregados</div>
+                    <p class="text-gray-400">En proyecto con MINEDU y Ministerio de España</p>
+                </div>
+                <div class="achievement-card bg-gray-800 p-8 rounded-3xl text-center">
+                    <div class="text-6xl font-bold text-[#BA6913] mb-2">100%</div>
+                    <div class="text-xl font-semibold mb-2">Soporte en Consultorios Críticos</div>
+                    <p class="text-gray-400">Hospital Carlos Lanfranco La Hoz</p>
+                </div>
+                <div class="achievement-card bg-gray-800 p-8 rounded-3xl text-center">
+                    <div class="text-6xl font-bold text-[#1377B7] mb-2">15+</div>
+                    <div class="text-xl font-semibold mb-2">Automatizaciones Implementadas</div>
+                    <p class="text-gray-400">Ahorro significativo de tiempo en procesos de clientes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experiencia" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-gray-800 mb-12">Experiencia Profesional</h2>
+            
+            <div class="space-y-12">
+                <!-- Job 1 -->
+                <div class="grid md:grid-cols-12 gap-8">
+                    <div class="md:col-span-4">
+                        <div class="bg-gradient-to-br from-[#BA13B7] to-[#BA6913] text-white p-6 rounded-3xl">
+                            <div class="font-semibold">Jefe de Proyectos</div>
+                            <div class="text-sm opacity-90">Development Data Analysis and Report</div>
+                            <div class="text-xs mt-6">Enero 2018 - Actual</div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8">
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex gap-3"><span class="text-[#BA13B7] text-xl">•</span> Desarrollo de interfaces web con PHP + Yii</li>
+                            <li class="flex gap-3"><span class="text-[#BA13B7] text-xl">•</span> Automatizaciones en Python y VBA</li>
+                            <li class="flex gap-3"><span class="text-[#BA13B7] text-xl">•</span> Administración de bases de datos PostgreSQL y MySQL</li>
+                            <li class="flex gap-3"><span class="text-[#BA13B7] text-xl">•</span> Mejora continua de procesos mediante bots y portales web</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Other jobs condensed -->
+                <div class="grid md:grid-cols-12 gap-8 opacity-90">
+                    <div class="md:col-span-4">
+                        <div class="p-6 border border-gray-200 rounded-3xl">
+                            <div class="font-semibold">Estadístico</div>
+                            <div>Hospital Carlos Lanfranco La Hoz (2015-2017)</div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8">
+                        <p class="text-gray-600">Formulación de reportes estadísticos, administración de bases de datos y envío de información al MINSA.</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-12 gap-8 opacity-90">
+                    <div class="md:col-span-4">
+                        <div class="p-6 border border-gray-200 rounded-3xl">
+                            <div class="font-semibold">Ingeniero de Sistemas</div>
+                            <div>PeruData Recovery SAC (2014 - Actual)</div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8">
+                        <p class="text-gray-600">Recuperación de datos, desarrollo de plataforma web y administración de redes y servidores.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-gray-800 mb-12">Proyectos Destacados</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl overflow-hidden shadow hover:shadow-xl transition-all">
+                    <div class="h-2 bg-gradient-to-r from-[#BA13B7] to-[#BA6913]"></div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3">Plataforma Web para Análisis de Datos</h3>
+                        <p class="text-gray-600 mb-6">Sistema completo desarrollado con PHP Yii para gestión y visualización de datos de clientes.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 text-xs px-3 py-1 rounded-full">PHP</span>
+                            <span class="bg-gray-100 text-xs px-3 py-1 rounded-full">Yii</span>
+                            <span class="bg-gray-100 text-xs px-3 py-1 rounded-full">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-3xl overflow-hidden shadow hover:shadow-xl transition-all">
+                    <div class="h-2 bg-gradient-to-r from-[#BA6913] to-[#1377B7]"></div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3">Sistema de Matrícula Web</h3>
+                        <p class="text-gray-600 mb-6">Plataforma de control de matrícula para Instituto IPEC implementada en entorno web.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 text-xs px-3 py-1 rounded-full">Web Development</span>
+                            <span class="bg-gray-100 text-xs px-3 py-1 rounded-full">Base de Datos</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-3xl overflow-hidden shadow hover:shadow-xl transition-all">
+                    <div class="h-2 bg-gradient-to-r from-[#1377B7] to-[#BA13B7]"></div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3">Plataforma de Recuperación de Datos</h3>
+                        <p class="text-gray-600 mb-6">Desarrollo de la plataforma web corporativa para PeruData Recovery.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 text-xs px-3 py-1 rounded-full">Full Stack</span>
+                            <span class="bg-gray-100 text-xs px-3 py-1 rounded-full">RAID Recovery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educación -->
+    <section id="educacion" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-gray-800 mb-12">Formación Académica</h2>
+            <div class="max-w-2xl mx-auto space-y-10">
+                <div class="flex gap-6">
+                    <div class="w-24 text-right text-sm font-medium text-gray-500">Maestría</div>
+                    <div>
+                        <div class="font-semibold">Maestría en Tecnologías Educativas</div>
+                        <div class="text-[#BA13B7]">Universidad César Vallejo</div>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="w-24 text-right text-sm font-medium text-gray-500">Pregrado</div>
+                    <div>
+                        <div class="font-semibold">Ingeniero de Sistemas</div>
+                        <div class="text-[#BA6913]">Universidad Telesup</div>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="w-24 text-right text-sm font-medium text-gray-500">Licenciatura</div>
+                    <div>
+                        <div class="font-semibold">Licenciado en Matemáticas, Física e Informática</div>
+                        <div class="text-[#1377B7]">Universidad Nacional José Faustino Sánchez Carrión</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-8">¿Hablemos?</h2>
+            <p class="max-w-md mx-auto mb-10 text-gray-300">Estoy disponible para nuevos desafíos y colaboraciones en proyectos tecnológicos.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-6 text-left max-w-md mx-auto">
+                <div class="bg-gray-800 p-6 rounded-3xl flex-1">
+                    <div class="text-[#BA13B7] mb-3"><i class="fas fa-envelope text-2xl"></i></div>
+                    <div class="font-medium">Email</div>
+                    <a href="mailto:Yuri.silva@ddar.pe" class="text-gray-300 hover:text-white">Yuri.silva@ddar.pe</a>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-3xl flex-1">
+                    <div class="text-[#BA6913] mb-3"><i class="fas fa-phone text-2xl"></i></div>
+                    <div class="font-medium">Teléfono</div>
+                    <a href="tel:960835892" class="text-gray-300 hover:text-white">960 835 892</a>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-sm text-gray-400">
+                Lima, Perú • Disponible para trabajo remoto o presencial
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-gray-400">© 2026 Yuri Mijail Hans Silva Ramos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already included
+        
+        function downloadCV() {
+            alert("En un entorno real, aquí se descargaría el PDF del CV. Para GitHub Pages puedes enlazar el archivo PDF.");
+            // window.location.href = "CV-Yuri-Silva.pdf";
+        }
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
